@@ -87,7 +87,7 @@ print("Dashboard public URL:", public_url)
 
 Created by [Functionalfreedom](https://github.com/Functionalfreedom) to demonstrate real-world business intelligence and automation skills.
 Interested in business intelligence and automation internship opportunities.  
-Contact: [YOUR_PUBLIC_EMAIL]
+
 
 ---
 
